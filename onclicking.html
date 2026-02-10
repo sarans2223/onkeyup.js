@@ -1,0 +1,11 @@
+<head><title>onclick</title></head>
+<input id="box" onkeyup="change()">
+
+<h1 id="result"></h1>
+<script>
+    var box=document.getElementById("box")
+    var result=document.getElementById("result")
+    function change(){
+        result.textContent=box.value
+    }
+</script>
